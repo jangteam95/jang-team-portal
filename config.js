@@ -3,7 +3,7 @@
    Isi dari Firebase Console > Project settings > Your apps (Web). Lihat README.md */
 window.JT_CONFIG = {
   firebase: {
-    apiKey: "",
-    projectId: ""
+    apiKey: "AIzaSyDkwa1InUJlVTsqMO2_AjbzkdlykAOBzQo",
+    projectId: "jang-team-portal"
   }
 };
